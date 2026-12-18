@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>CV – Koffi Elvis Willy Bekanty</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+  <img src="/assets/Professional Passport Portrait.png" width="140" alt="Photo de Koffi Elvis">
+  <div>
+  <h1> Koffi Elvis Willy Bekanty </h1>
+  <p class="metier"> Développeur Web Full Stack Junior</p>
+  </div>
+  <button id="btn-theme" type="button">Mode sombre</button>
+  </header>
+
+  <main>
+  <section>
+  <h2>Profil</h2>
+  <p><strong>Diplômé d’une Licence en informatique (Développement d’applications mobiles et
+  Full Stack)</strong>, je conçois des applications web sur la pile<strong> MERN (MongoDB, Express,
+  React, Node.js)</strong> et des applications mobiles avec Flutter et Firebase. Formé dans un
+  environnement anglophone, je recherche un stage pour renforcer
+  mes compétences et les mettre en pratique au sein d’une équipe de développement et contribuer à des
+  solutions <em>logicielles fiables</em>.</p>
+  </section>
+
+  <section>
+  <h2>Contact</h2>
+  <p>Port-Bouët, Abidjan. <br> <button id="btn-tel" type="button">Afficher mon numéro</button>
+  <span id="tel" hidden>+225 07 59 24 90 42</span><br> <br> <a href="mailto:elviskoffi18@gmail.com">elviskoffi18@gmail.com</a> <br> <a href="https://www.linkedin.com/in/elvis-willy-koffi" target="_blank">LinkedIn</a> <br> <a href="portfolio-elvis-koffi.vercel.app" target="_blank">Mon Portfolio</a></p>
+  </section>
+
+  <section>
+  <h2>Compétences</h2> 
+  <input id="recherche" type="search" placeholder="Filtrer mes compétences…">
+  <ul class="tags" id="competences"> </ul>
+  </section>
+
+  <section>
+  <h2>Langues</h2>
+  <ul>
+  <li><strong>Français</strong> : langue maternelle</li>
+  <li><strong>Anglais</strong> : Courant</li>
+  </ul>
+  </section>
+ 
+  <section>
+  <h2>Expérience</h2>
+  <div id="experiences"></div>
+  </section>
+
+  <section>
+  <h2>Formation</h2> <!-- À compléter : ajouter le certificat Elevate -->
+  <h3>Licence en informatique – Développement d’applications mobiles et Full Stack</h3>
+  <p>Poornima University, Inde (cursus en anglais) | 2022 – 2025</p>
+
+  <h3>Baccalauréat série D</h3>
+  <p>Lycée Moderne BAD de N’Douci, Côte d’Ivoire | 2020</p>
+  </section>
+  </main>
+
+  <section>
+  <h2>Écris-moi</h2>
+  <form id="contact-form">
+    <label for="nom">Ton nom</label>
+    <input id="nom" name="nom">
+    <label for="message">Ton message</label>
+    <textarea id="message" name="message"></textarea>
+    <button type="submit">Envoyer</button>
+  </form>
+  <p id="merci"></p>
+</section>
+
+<footer> <p> © <span id="annee"> 2026</span> Koffi Elvis</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
